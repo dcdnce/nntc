@@ -1,9 +1,8 @@
 ## Interface: 16001
 ## Title: NativeNameplateThreatColor
-## Notes: Recolors Blizzard nameplates by threat (2 colors, tank/DPS inverted).
+## Notes: Recolors Blizzard nameplates threat
 ## Author: paulf
 ## Version: 1.0.0
-## Dependencies: Blizzard_NamePlates
 ## SavedVariables: NNTCDB
 
 Helpers.lua

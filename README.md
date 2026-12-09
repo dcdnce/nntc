@@ -1,7 +1,8 @@
 # NativeNameplateThreatColor (NNTC)
 
-Lightweight addon for **WoW Forever**: recolors native Blizzard threat nameplates
-**2 colors** (safe / danger), inverted tank ↔ DPS
+Lightweight addon that recolors native Blizzard threat plates.
+**2 colors** (safe / danger), inverted tank ↔ DPS.
+No libs or dependencies, ~300 lines, and no AI :)
 
 ## Behavior
 
